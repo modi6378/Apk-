@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">باني APK</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">البناء</string>
+    <string name="nav_runs">المتابعة</string>
+    <string name="nav_workflows">المخططات</string>
+    <string name="nav_account">الحساب</string>
+
+    <!-- Common -->
+    <string name="action_copy">نسخ</string>
+    <string name="action_copied">تم النسخ</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_open_github">فتح في GitHub</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_delete">حذف السجل</string>
+    <string name="action_share_apk">مشاركة / فتح APK</string>
+    <string name="action_save_downloads">حفظ في التنزيلات</string>
+    <string name="action_download_apk">تنزيل APK</string>
+    <string name="action_view_logs">عرض السجلات</string>
+
+    <!-- Studio Screen -->
+    <string name="studio_hero_title">حوّل مشروعك إلى APK جاهز</string>
+    <string name="studio_hero_subtitle">اختر مجلد الكود، وسيتولى GitHub Actions التجميع والتوقيع والتحقق سحابيًا.</string>
+    <string name="studio_connected_badge">متصل بـ GitHub</string>
+    <string name="studio_disconnected_badge">غير متصل</string>
+    <string name="studio_connect_prompt">سجّل دخولك عبر رمز GitHub للبدء بالبناء السحابي.</string>
+    <string name="studio_go_account">ربط الحساب</string>
+    <string name="studio_step_folder">١. اختيار مجلد المشروع</string>
+    <string name="studio_pick_folder">اختيار مجلد من الجهاز</string>
+    <string name="studio_change_folder">تغيير المجلد</string>
+    <string name="studio_scanning">جاري فحص الملفات واكتشاف اللغة…</string>
+    <string name="studio_step_config">٢. إعدادات البناء والتوقيع</string>
+    <string name="studio_repo_label">اسم مستودع GitHub (خاص)</string>
+    <string name="studio_repo_hint">مثال: my-android-app</string>
+    <string name="studio_project_type_label">نوع المشروع المكتشف</string>
+    <string name="studio_signing_auto">توقيع تلقائي فوري</string>
+    <string name="studio_signing_auto_desc">ينشئ مفتاح RSA 2048 مؤقت للتجربة والتثبيت المباشر مع التحقق الكامل عبر apksigner.</string>
+    <string name="studio_signing_secrets">أسرار GitHub الخاصة بك</string>
+    <string name="studio_signing_secrets_desc">يستخدم KEYSTORE_BASE64 وكلمات المرور المخزنة في أسرار المستودع للإصدار الرسمي.</string>
+    <string name="studio_build_mode_debug">Debug</string>
+    <string name="studio_build_mode_release">Release</string>
+    <string name="studio_universal_apk">شامل لجميع المعالجات (ARM64 + ARM32 + x86_64)</string>
+    <string name="studio_start_build">رفع وبناء APK سحابيًا</string>
+    <string name="studio_building_now">جاري الرفع والتجهيز…</string>
+    <string name="studio_files_summary">%1$d ملف · %2$s</string>
+    <string name="studio_warnings_title">تنبيهات الفحص</string>
+    <string name="studio_recent_build">آخر عملية بناء</string>
+    <string name="studio_empty_folder_hint">يستخدم التطبيق منتقي المجلدات الرسمي (SAF) بدون طلب صلاحيات تخزين شاملة.</string>
+    <string name="studio_web_wrapper_note">سيتم إنشاء غلاف Android WebView تلقائيًا لحزم ملفات الويب داخل APK موقّع.</string>
+    <string name="studio_python_note">سيتم استخدام Buildozer لإنتاج APK. إذا لم يوجد buildozer.spec سيُنشأ قالب مبدئي تلقائيًا.</string>
+
+    <!-- Runs Screen -->
+    <string name="runs_title">متابعة البناء</string>
+    <string name="runs_empty_title">لا توجد عمليات بناء بعد</string>
+    <string name="runs_empty_subtitle">اختر مجلد مشروع من تبويب البناء لرفع الملفات وتشغيل أول بناء سحابي.</string>
+    <string name="runs_status_uploading">جاري الرفع</string>
+    <string name="runs_status_queued">في الانتظار</string>
+    <string name="runs_status_in_progress">قيد التجميع</string>
+    <string name="runs_status_success">مكتمل وموقّع</string>
+    <string name="runs_status_failure">فشل البناء</string>
+    <string name="runs_status_cancelled">ملغي</string>
+    <string name="runs_steps_title">مراحل التجميع والتحقق</string>
+    <string name="runs_logs_title">سجل الخادم المباشر</string>
+    <string name="runs_logs_loading">جاري تحميل السجلات…</string>
+    <string name="runs_artifact_ready">حزمة APK جاهزة للتنزيل</string>
+    <string name="runs_downloading">جاري التنزيل والفحص…</string>
+    <string name="runs_sha256_label">بصمة التحقق SHA-256</string>
+    <string name="runs_saved_to_downloads">تم حفظ APK في مجلد التنزيلات</string>
+
+    <!-- Workflows Screen -->
+    <string name="workflows_title">مخططات البناء الجاهزة</string>
+    <string name="workflows_subtitle">ملفات GitHub Actions المولدة تلقائيًا للتجميع والتوقيع والتحقق.</string>
+    <string name="workflows_yaml_label">build-apk.yml</string>
+
+    <!-- Account Screen -->
+    <string name="account_title">حساب GitHub والتوقيع</string>
+    <string name="account_signin_title">ربط حساب GitHub</string>
+    <string name="account_signin_desc">أدخل رمز وصول شخصي (PAT) بصلاحيتي repo و workflow. يُحفظ الرمز مشفرًا محليًا باستخدام Android Keystore ولا يُرسل إلا إلى api.github.com.</string>
+    <string name="account_token_label">رمز الوصول الشخصي (GitHub Token)</string>
+    <string name="account_token_placeholder">ghp_… أو github_pat_…</string>
+    <string name="account_create_token_btn">إنشاء رمز جديد من GitHub</string>
+    <string name="account_connect_btn">تحقق وربط الحساب</string>
+    <string name="account_connecting">جاري التحقق من GitHub…</string>
+    <string name="account_disconnect_btn">فصل الحساب وحذف الرمز</string>
+    <string name="account_scopes_label">الصلاحيات المفعلة</string>
+    <string name="account_secrets_title">إعداد التوقيع الرسمي (اختياري)</string>
+    <string name="account_secrets_desc">إذا اخترت وضع «أسرار GitHub»، أضف القيم التالية في Settings → Secrets and variables → Actions داخل مستودعك:</string>
+    <string name="account_security_title">حماية البيانات</string>
+    <string name="account_security_body">يُشفّر رمز GitHub بمفتاح عتادي داخل Android Keystore ويُستثنى من النسخ الاحتياطي السحابي، كما يُفحص كل ملف مضغوط لمنع مسارات الاستخراج غير الآمنة.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_illustration">رسم توضيحي لمسار البناء السحابي</string>
+    <string name="cd_github_avatar">صورة حساب GitHub</string>
+    <string name="cd_toggle_token_visibility">إظهار أو إخفاء الرمز</string>
+    <string name="cd_status_icon">حالة عملية البناء</string>
+</resources>

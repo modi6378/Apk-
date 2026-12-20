@@ -1,0 +1,6 @@
+{
+  "name": "باني APK",
+  "description": "أداة بناء سحابية لتحويل مجلدات المشاريع إلى ملفات APK موقّعة ومحققة عبر GitHub Actions",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
